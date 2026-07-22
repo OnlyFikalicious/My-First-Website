@@ -1,0 +1,82 @@
+/* body{
+     background-color: blueviolet;
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: white;
+font-size: 40px;
+    font-weight: 900;
+    text-align: center;
+} */
+
+nav{
+    display: flex;
+    background-color: rgb(211, 77, 99);
+    justify-content: space-between;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+padding: 15px;
+}
+
+nav .logo{
+    color: rgb(235, 74, 101);
+    font-size: 15px;
+    font-weight: 900;
+    margin-left: 15px;
+    text-transform: uppercase;
+    font-family: monospace;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin-left: 15px;
+}
+
+ul a{
+    text-decoration: none;
+    padding: 10px;
+    color: rgb(255, 170, 184);
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+/* hero sect desgn */
+.hero{
+    background-image: url(./images/download\ \(1\).jfif);
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.content{
+    text-align: center;
+    padding-top: 150px;
+}
+
+.content h1{
+    color: rgb(231, 104, 125);
+    font-size: 50px;
+    font-weight: 900;
+}
+
+.content p{
+    color: rgb(231, 104, 125);
+    font-size: 20px;
+    font-weight: 900;
+}
+
+button{
+    margin: 20px;
+    padding: 12px 15px;
+    border-radius: 5px;
+    border-style: none;
+    font-weight: 900;
+}
+
+
+.btn1{
+    background-color: pink;
+    f
+}
